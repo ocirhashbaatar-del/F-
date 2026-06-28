@@ -1,0 +1,9 @@
+{
+  "name": "cs3-root",
+  "private": true,
+  "scripts": {
+    "dev": "npm run dev --prefix duk-ochir",
+    "install": "npm install --prefix duk-ochir",
+    "install:all": "npm run install:all --prefix duk-ochir"
+  }
+}
